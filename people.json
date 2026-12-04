@@ -1,0 +1,40 @@
+[
+  {
+    "name": { "en": "Teng Lu", "zh": "鲁腾" },
+    "role": {
+      "en": "Service innovation and behavioral decision-making",
+      "zh": "服务创新与行为决策"
+    },
+    "bio": {
+      "en": "Teng Lu holds a PhD in Business Administration from Harbin Institute of Technology and is a postdoctoral researcher at its Shenzhen campus. He studies service innovation and employee behavior in hospitality, AI in service management, and social influences on consumer and intertemporal decisions.",
+      "zh": "鲁腾获哈尔滨工业大学工商管理博士学位，现为哈尔滨工业大学（深圳）博士后研究人员。他研究酒店服务创新与员工行为、人工智能在服务管理中的应用，以及社会因素对消费者与跨期决策的影响。"
+    },
+    "areas": [
+      "behavioral-decision-making",
+      "consumer-behavior",
+      "artificial-intelligence-and-business"
+    ],
+    "photo": "member-teng-lu.webp",
+    "orcid": "https://orcid.org/0000-0003-2882-8072",
+    "scholarSearch": "https://scholar.google.com/scholar?as_sauthors=Teng+Lu&q=%22Time+Matters%3A+Time+Perspectives+Predict+Intertemporal+Prosocial+Preferences%22"
+  },
+  {
+    "name": { "en": "Mei Hong", "zh": "洪梅" },
+    "role": {
+      "en": "AI in business and quantitative behavioral research",
+      "zh": "人工智能商业应用与定量行为研究"
+    },
+    "bio": {
+      "en": "Mei Hong holds a PhD in Business Administration and a master’s degree in Computational Mathematics from Harbin Institute of Technology. She is a postdoctoral researcher at the Shenzhen Research Institute of The Chinese University of Hong Kong. She uses experiments, surveys, and quantitative methods to study AI in sustainable operations, service innovation, and consumer and prosocial decisions.",
+      "zh": "洪梅获哈尔滨工业大学工商管理博士学位和计算数学硕士学位，现为香港中文大学深圳研究院博士后研究人员。她运用实验、问卷调查与定量分析，研究人工智能在可持续运营中的应用、服务创新、消费者决策及亲社会决策。"
+    },
+    "areas": [
+      "behavioral-decision-making",
+      "consumer-behavior",
+      "artificial-intelligence-and-business"
+    ],
+    "photo": "member-mei-hong.webp",
+    "orcid": "https://orcid.org/0000-0002-7434-5533",
+    "scholarSearch": "https://scholar.google.com/scholar?as_sauthors=Mei+Hong&q=%22Can+you+change+my+generosity+towards+future+others%22"
+  }
+]

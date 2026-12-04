@@ -1,0 +1,40 @@
+[
+  {
+    "title": {
+      "en": "How low-carbon consumption intentions form and persist under uncertainty",
+      "zh": "不确定情境下个体低碳消费意愿的形成机制与稳定性"
+    },
+    "summary": {
+      "en": "A behavioral economics study of how people form intentions to consume less carbon-intensive products and how those intentions persist under uncertainty. Lab members contributed to the project.",
+      "zh": "从行为经济学角度研究不确定情境下个体低碳消费意愿的形成及其稳定性。实验室成员曾参与该项目。"
+    },
+    "period": "2022.01–2025.12",
+    "funder": {
+      "en": "National Natural Science Foundation of China (NSFC)",
+      "zh": "国家自然科学基金"
+    },
+    "grant": "72174043",
+    "areas": [
+      "consumer-behavior",
+      "behavioral-decision-making"
+    ],
+    "attribution": "prior"
+  },
+  {
+    "title": {
+      "en": "Low-carbon transition in Northeast China",
+      "zh": "东北地区低碳转型与升级"
+    },
+    "summary": {
+      "en": "A study of mechanisms for low-carbon transition and upgrading in Northeast China under the dual pressures of economic growth and environmental protection. Lab members contributed to the project.",
+      "zh": "研究经济增长与环境保护双重压力下，东北地区低碳转型与升级的机制。实验室成员曾参与该项目。"
+    },
+    "period": "2018.01–2021.12",
+    "funder": {
+      "en": "National Natural Science Foundation of China (NSFC)",
+      "zh": "国家自然科学基金"
+    },
+    "grant": "71774039",
+    "attribution": "prior"
+  }
+]

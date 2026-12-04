@@ -1,0 +1,157 @@
+[
+  {
+    "title": {
+      "en": "How team knowledge sharing drives employee service innovation in luxury hotels: A cross-level model",
+      "zh": "团队知识共享如何推动高端酒店员工服务创新：一项跨层次模型研究"
+    },
+    "authors": "Teng Lu, Mei Hong",
+    "venue": "International Journal of Hospitality Management, 140, 104864",
+    "year": 2027,
+    "note": { "en": "Published online in August 2026.", "zh": "于 2026 年 8 月在线发表。" },
+    "areas": ["marketing-science"],
+    "attribution": "external",
+    "affiliation": {
+      "en": "Harbin Institute of Technology, Shenzhen and Shenzhen Research Institute, The Chinese University of Hong Kong",
+      "zh": "哈尔滨工业大学（深圳）、香港中文大学深圳研究院"
+    },
+    "doi": "10.1016/j.ijhm.2026.104864"
+  },
+  {
+    "title": {
+      "en": "From AI competencies to energy-saving value: A capability–behavior–performance model",
+      "zh": "从人工智能能力到节能价值：一项能力、行为与绩效模型研究"
+    },
+    "authors": "Mei Hong, Teng Lu",
+    "venue": "Journal of Cleaner Production, 576, 149381",
+    "year": 2026,
+    "areas": ["artificial-intelligence-and-business", "digital-innovation"],
+    "attribution": "external",
+    "doi": "10.1016/j.jclepro.2026.149381"
+  },
+  {
+    "title": {
+      "en": "Charity begins with prosocial music: Musical differences in intertemporal prosocial discounting and generosity",
+      "zh": "慈善始于亲社会音乐：跨期亲社会折扣与慷慨行为中的音乐差异"
+    },
+    "authors": "Mei Hong, Dapeng Liang, Teng Lu",
+    "venue": "Psychology of Music, 53(1), 6–20",
+    "year": 2025,
+    "areas": [
+      "behavioral-decision-making"
+    ],
+    "attribution": "prior",
+    "priorInstitution": {
+      "en": "School of Management, Harbin Institute of Technology",
+      "zh": "哈尔滨工业大学管理学院"
+    },
+    "doi": "10.1177/03057356241238004"
+  },
+  {
+    "title": {
+      "en": "Can you change my generosity towards future others? The impact of observability on intertemporal pro-social decisions",
+      "zh": "你能改变我对未来他人的慷慨程度吗？可观察性对跨期亲社会决策的影响"
+    },
+    "authors": "Mei Hong, Dapeng Liang, Teng Lu",
+    "venue": "Journal of Behavioral Decision Making, 37(1), e2365",
+    "year": 2024,
+    "areas": [
+      "behavioral-decision-making"
+    ],
+    "attribution": "prior",
+    "priorInstitution": {
+      "en": "School of Management, Harbin Institute of Technology",
+      "zh": "哈尔滨工业大学管理学院"
+    },
+    "doi": "10.1002/bdm.2365"
+  },
+  {
+    "title": {
+      "en": "Shaping future generosity: The role of injunctive social norms in intertemporal pro-social giving",
+      "zh": "塑造未来的慷慨：指令性社会规范在跨期亲社会给予中的作用"
+    },
+    "authors": "Teng Lu, Dapeng Liang, Mei Hong",
+    "venue": "Journal of Economic Psychology, 102, 102717",
+    "year": 2024,
+    "areas": [
+      "behavioral-decision-making"
+    ],
+    "attribution": "prior",
+    "priorInstitution": {
+      "en": "School of Management, Harbin Institute of Technology",
+      "zh": "哈尔滨工业大学管理学院"
+    },
+    "doi": "10.1016/j.joep.2024.102717"
+  },
+  {
+    "title": {
+      "en": "The effect of brief digital mindfulness-based interventions on increasing online charitable behavior in Chinese adolescents",
+      "zh": "简短数字正念干预对促进中国青少年线上慈善行为的影响"
+    },
+    "authors": "Mei Hong, Dapeng Liang, Teng Lu, Shengchen Liu",
+    "venue": "Frontiers in Psychology, 14, 1213089",
+    "year": 2023,
+    "areas": [
+      "behavioral-decision-making"
+    ],
+    "attribution": "prior",
+    "priorInstitution": {
+      "en": "School of Management, Harbin Institute of Technology",
+      "zh": "哈尔滨工业大学管理学院"
+    },
+    "doi": "10.3389/fpsyg.2023.1213089"
+  },
+  {
+    "title": {
+      "en": "“Fill the World with Love”: Songs with Prosocial Lyrics Enhance Online Charitable Donations among Chinese Adults",
+      "zh": "《让世界充满爱》：亲社会歌词促进中国成年人线上慈善捐赠"
+    },
+    "authors": "Mei Hong, Dapeng Liang, Teng Lu",
+    "venue": "Behavioral Sciences, 13(9), 739",
+    "year": 2023,
+    "areas": [
+      "behavioral-decision-making"
+    ],
+    "attribution": "prior",
+    "priorInstitution": {
+      "en": "School of Management, Harbin Institute of Technology",
+      "zh": "哈尔滨工业大学管理学院"
+    },
+    "doi": "10.3390/bs13090739"
+  },
+  {
+    "title": {
+      "en": "Time Matters: Time Perspectives Predict Intertemporal Prosocial Preferences",
+      "zh": "时间很重要：时间洞察力预测跨期亲社会偏好"
+    },
+    "authors": "Teng Lu, Dapeng Liang, Mei Hong",
+    "venue": "Behavioral Sciences, 13(7), 590",
+    "year": 2023,
+    "areas": [
+      "behavioral-decision-making"
+    ],
+    "attribution": "prior",
+    "priorInstitution": {
+      "en": "School of Management, Harbin Institute of Technology",
+      "zh": "哈尔滨工业大学管理学院"
+    },
+    "doi": "10.3390/bs13070590"
+  },
+  {
+    "title": {
+      "en": "Regret Now, Compensate It Later: The Benefits of Experienced Regret on Future Altruism",
+      "zh": "当下后悔，日后补偿：体验后悔对未来利他行为的促进作用"
+    },
+    "authors": "Teng Lu, Dapeng Liang, Mei Hong, Jiayin Sun",
+    "venue": "Frontiers in Psychology, 13, 840809",
+    "year": 2022,
+    "areas": [
+      "behavioral-decision-making"
+    ],
+    "attribution": "prior",
+    "priorInstitution": {
+      "en": "School of Management, Harbin Institute of Technology",
+      "zh": "哈尔滨工业大学管理学院"
+    },
+    "doi": "10.3389/fpsyg.2022.840809"
+  }
+]

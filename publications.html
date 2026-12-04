@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse publications by year and research area.">
+  <meta name="theme-color" content="#f9fafc">
+  <title>Publications | Future Decision Lab</title>
+  <link rel="icon" href="fdl.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" type="module"></script>
+</head>
+<body data-page="publications">
+  <a href="#main" class="skip-link" data-text="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap site-bar">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-text="lab">Future Decision Lab</span></a>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" data-text="menu" hidden>Menu</button>
+      <nav class="site-nav" id="main-nav" aria-label="Main navigation" data-label="nav">
+        <a href="./" data-text="home">Home</a>
+        <a href="people.html" data-text="people">People</a>
+        <a href="research.html" data-text="research">Research</a>
+        <a href="publications.html" data-text="publications" aria-current="page">Publications</a>
+        <a href="projects.html" data-text="projects">Projects</a>
+        <a href="collaboration.html" data-text="collaboration">Collaboration</a>
+        <a href="resources.html" data-text="resources">Resources</a>
+        <a href="contact.html" data-text="contact">Contact</a>
+      </nav>
+      <div class="language" role="group" aria-label="Language" data-label="language" hidden>
+        <button type="button" lang="en" data-lang="en" aria-label="English" aria-pressed="true">EN</button>
+        <button type="button" lang="zh-CN" data-lang="zh" aria-label="简体中文" aria-pressed="false">中文</button>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+<header class="wrap page-heading"><h1 data-text="publications">Publications</h1><p data-text="publicationsIntro">Browse publications by year and research area.</p></header>
+<div class="wrap page-content publications" data-record-page="publications">
+  <form class="filters" id="publication-filters" aria-label="Filter publications" data-label="filters" hidden>
+    <label><span data-text="year">Year</span><select id="filter-year"><option value="" data-text="allYears">All years</option></select></label>
+    <label><span data-text="area">Research area</span><select id="filter-area"><option value="" data-text="allAreas">All areas</option></select></label>
+    <button type="reset" class="text-link" data-text="clear">Clear filters</button>
+  </form>
+  <p id="publication-status" class="sr-only" role="status" aria-live="polite"></p>
+  <div id="publication-error" aria-live="polite"></div>
+  <section class="record-group"><div><h2 data-text="labWork">Future Decision Lab publications</h2><p data-text="labWorkDesc">Work conducted under Future Decision Lab after its establishment.</p></div><div id="lab-publications" class="records"><p class="empty-state" data-text="papersEmpty">No publications have been listed in this category yet.</p></div></section>
+  <section class="record-group"><div><h2 data-text="externalWork">Recent work under other affiliations</h2><p data-text="externalWorkDesc">Recent publications from members’ individual academic appointments.</p></div><div id="external-publications" class="records"><p class="empty-state" data-text="papersEmpty">No publications have been listed in this category yet.</p></div></section>
+  <section class="record-group"><div><h2 data-text="prior">Work from prior affiliations</h2><p data-text="priorDesc">Work completed under members’ previous institutional affiliations.</p></div><div id="prior-publications" class="records"><p class="empty-state" data-text="papersEmpty">No publications have been listed in this category yet.</p></div></section>
+</div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><a href="./" class="footer-brand" data-text="lab">Future Decision Lab</a><p data-text="footerStatus">An independent academic research team.</p></div>
+      <div class="footer-links"><a href="contact.html" data-text="contact">Contact</a><a href="https://github.com/futuredecisionlab/futuredecisionlab.github.io" data-text="repository">Website repository</a></div>
+    </div>
+  </footer>
+</body>
+</html>
